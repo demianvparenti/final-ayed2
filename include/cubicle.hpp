@@ -6,7 +6,7 @@
 
 class Cubicle
 {
-protected:
+private:
     int id;
     bool isAvailable;
     static int nextId;

@@ -17,7 +17,7 @@ public:
     int getID();
     string getName();
     static Client createClient();
-    void showAllClients(const std::vector<std::shared_ptr<Client>> &clients);
+    void showAllClients(const vector<shared_ptr<Client>> &clients);
 };
 
 #endif

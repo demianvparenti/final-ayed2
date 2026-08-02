@@ -4,7 +4,7 @@
 
 class iMessage
 {
-public:
+protected:
     virtual ~iMessage() = default;
     virtual void sendMessage(const std::string &message) = 0;
 };

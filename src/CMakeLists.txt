@@ -1,0 +1,1 @@
+target_sources(simulacion-final1 PRIVATE client.cpp contract.cpp cubicle.cpp fbmessage.cpp igmessage.cpp wamessage.cpp)

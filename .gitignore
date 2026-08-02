@@ -1,0 +1,16 @@
+build/
+third_party/
+TODO.md
+Simulacion Final Algo II-2026.pdf
+*.pdf
+*.o
+*.obj
+*.exe
+*.pdb
+*.out
+*.a
+*.so
+*.dylib
+.vscode/
+.idea/
+*.user
